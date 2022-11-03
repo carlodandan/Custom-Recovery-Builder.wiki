@@ -1,1 +1,3 @@
-[Instructions](https://github.com/cd-Spidey/Custom-Recovery-Builder/wiki/Custom-Recovery-Builder)
+- [Repository Main Page](https://github.com/cd-Spidey/Custom-Recovery-Builder.git)
+- [Action Tab](https://github.com/cd-Spidey/Custom-Recovery-Builder/actions)
+- [Instructions](https://github.com/cd-Spidey/Custom-Recovery-Builder/wiki/Custom-Recovery-Builder)
